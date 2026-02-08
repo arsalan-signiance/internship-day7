@@ -112,8 +112,6 @@ I also watched a **KodeKloud YouTube tutorial** for the setup and will install L
 
 ## Notes
 - Attached PDF contains handwritten notes from Sections 21–33.
-- Some services need further revision.
-- Will complete hands-on practice and review the confusing topics.
 
 ---
 
